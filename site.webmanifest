@@ -1,0 +1,12 @@
+{
+  "name": "Quan's Towing, Prince Albert",
+  "short_name": "Quan's Towing",
+  "start_url": "/quanstowing-preview/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#d7141a",
+  "icons": [
+    { "src": "/quanstowing-preview/assets/img/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/quanstowing-preview/assets/img/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

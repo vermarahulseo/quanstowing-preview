@@ -1,12 +1,44 @@
 {
   "name": "Quan's Towing, Prince Albert",
   "short_name": "Quan's Towing",
+  "description": "Towing and roadside help in Prince Albert, SK. 306-961-2231",
+  "lang": "en-CA",
   "start_url": "/quanstowing-preview/",
+  "scope": "/quanstowing-preview/",
   "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#d7141a",
+  "theme_color": "#ffffff",
   "icons": [
-    { "src": "/quanstowing-preview/assets/img/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
-    { "src": "/quanstowing-preview/assets/img/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+    {
+      "src": "/quanstowing-preview/assets/img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/quanstowing-preview/assets/img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/quanstowing-preview/assets/img/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/quanstowing-preview/assets/img/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Send my location",
+      "url": "/quanstowing-preview/contact/#location"
+    },
+    {
+      "name": "Broke down on the highway",
+      "url": "/quanstowing-preview/guides/highway-breakdown/"
+    }
   ]
 }

@@ -792,3 +792,6 @@ h2{text-wrap:balance}
   #services ~ section .gcards > :nth-child(n+4){display:none}
 }
 @media (max-width:360px){.bento .pcardx:first-child,.bento .pcardx:last-child:nth-child(even){min-height:290px}}
+/* Laptops: headline on two lines, so the call button stays on the first screen */
+@media (min-width:1001px){.hero-photo .hero-copy{max-width:820px}.hero-photo .lead{max-width:40ch}}
+@media (min-width:1001px) and (max-height:820px){.hero.hero-photo .wrap{padding-top:44px}}

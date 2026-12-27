@@ -1,8 +1,8 @@
 // Keeps the phone number and key pages available when the signal drops.
 // Network first: people always get the newest page when they're online.
-var CACHE = 'quans-27c389b0';
+var CACHE = 'quans-7b51123d';
 var BASE = new URL('./', self.location).pathname;
-var CORE = ['', 'offline/', 'contact/', 'guides/highway-breakdown/', 'guides/slid-into-ditch/', 'guides/car-wont-start-in-cold/', 'assets/css/style.css?v=27c389b0', 'assets/js/site.js?v=27c389b0', 'assets/img/logo-320.png'].map(function (p) { return BASE + p; });
+var CORE = ['', 'offline/', 'contact/', 'guides/highway-breakdown/', 'guides/slid-into-ditch/', 'guides/car-wont-start-in-cold/', 'assets/css/style.css?v=7b51123d', 'assets/js/site.js?v=7b51123d', 'assets/img/logo-320.png'].map(function (p) { return BASE + p; });
 
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(CORE); }).then(function () { return self.skipWaiting(); }));

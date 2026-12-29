@@ -28,47 +28,47 @@
     if (i > 0) el.style.transitionDelay = Math.min(i, 6) * 70 + 'ms';
   });
 
-  // Soft light that follows the pointer across glass cards.
-  document.querySelectorAll('.spot, .steps-glass li, .gcard').forEach(function (el) {
-    el.addEventListener('pointermove', function (e) {
-      var r = el.getBoundingClientRect();
-      el.style.setProperty('--mx', (e.clientX - r.left) + 'px');
-      el.style.setProperty('--my', (e.clientY - r.top) + 'px');
-    });
-  });
-
   // Anything already on screen shows straight away; only content below the fold animates.
   document.querySelectorAll('.reveal').forEach(function (el) {
     if (el.getBoundingClientRect().top < window.innerHeight) { el.style.transition = 'none'; el.classList.add('in'); }
   });
-  var items = document.querySelectorAll('.reveal:not(.in)');
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (!e.isIntersecting) return;
-        var t = e.target; t.classList.add('in'); io.unobserve(t);
-        // Drop the stagger delay afterwards so hover effects respond instantly.
-        setTimeout(function () { t.style.transitionDelay = ''; }, 1300);
-      });
-    }, { rootMargin: '0px 0px -8% 0px' });
-    items.forEach(function (el) { io.observe(el); });
-  } else {
-    items.forEach(function (el) { el.classList.add('in'); });
-  }
+  // Everything at or above the bottom of the screen is shown, even after a fast flick or a jump, so text can't be missed.
+  var items = Array.prototype.slice.call(document.querySelectorAll('.reveal:not(.in)'));
+  var sweep = function () {
+    items = items.filter(function (el) {
+      if (el.getBoundingClientRect().top > window.innerHeight * .94) return true;
+      el.classList.add('in');
+      // Drop the stagger delay afterwards so hover effects respond instantly.
+      setTimeout(function () { el.style.transitionDelay = ''; }, 1300);
+      return false;
+    });
+    if (!items.length) { window.removeEventListener('scroll', sweep); window.removeEventListener('resize', sweep); }
+  };
+  window.addEventListener('scroll', sweep, { passive: true });
+  window.addEventListener('resize', sweep);
+  window.addEventListener('beforeprint', function () { items.forEach(function (el) { el.classList.add('in'); }); });
 
   var picker = document.querySelector('[data-picker]');
   if (picker) {
-    var panel = picker.querySelector('.answer-panel');
+    var panel = picker.querySelector('.answer'), chips = picker.querySelector('.chips');
+    // The white pane slides to the chosen problem.
+    var slide = function () {
+      var li = chips.querySelector('[aria-pressed="true"]').parentNode;
+      chips.style.setProperty('--x', li.offsetLeft + 'px'); chips.style.setProperty('--y', li.offsetTop + 'px');
+      chips.style.setProperty('--w', li.offsetWidth + 'px'); chips.style.setProperty('--h', li.offsetHeight + 'px');
+    };
+    slide(); chips.classList.add('slides');
+    if ('ResizeObserver' in window) new ResizeObserver(slide).observe(chips);
     picker.querySelectorAll('.chip').forEach(function (chip) {
       chip.addEventListener('click', function () {
         picker.querySelectorAll('.chip').forEach(function (c) { c.setAttribute('aria-pressed', 'false'); });
-        chip.setAttribute('aria-pressed', 'true');
+        chip.setAttribute('aria-pressed', 'true'); slide();
+        panel.classList.remove('swap'); void panel.offsetWidth; panel.classList.add('swap');
         panel.querySelector('[data-t]').textContent = chip.dataset.title;
         panel.querySelector('[data-d]').textContent = chip.dataset.text;
         panel.querySelector('[data-l]').href = chip.dataset.href;
         var tx = panel.querySelector('[data-text]');
         tx.href = tx.getAttribute('href').replace(/need=[a-z]+/, 'need=' + chip.dataset.need);
-        panel.querySelector('.badge-ico use').setAttribute('href', chip.dataset.icon);
       });
     });
   }

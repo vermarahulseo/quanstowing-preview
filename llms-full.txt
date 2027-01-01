@@ -1,17 +1,17 @@
 # Quan's Towing: full site content
 
-> Towing and roadside assistance in Prince Albert, Saskatchewan, Canada. Phone +1 306-961-2231. 251 13 St E, Prince Albert, SK S6V 1C8. Updated 2026-12-30.
+> Towing and roadside assistance in Prince Albert, Saskatchewan, Canada. Phone +1 306-961-2231. 251 13 St E, Prince Albert, SK S6V 1C8. Updated 2027-01-01.
 
 ---
 URL: https://vermarahulseo.github.io/quanstowing-preview/about/
 Title: About Quan's Towing | Local Tow Company in Prince Albert, SK
-Summary: Quan's Towing is a locally run towing and roadside assistance company on 13th Street East in Prince Albert, Saskatchewan. Here's how we work.
+Summary: Quan's Towing is a towing and roadside assistance company on 13th Street East in Prince Albert, Saskatchewan. Here's how we work.
 
 # About Quan's Towing
 
-A Prince Albert tow company that treats every call like a neighbour's on the other end, because it usually is.
+A tow company on 13th Street East in Prince Albert. Here is how we work when you call.
 
-Quan's Towing is a locally run towing and emergency roadside company at 251 13 St E, Prince Albert, Saskatchewan. We tow and rescue vehicles, boost batteries, deliver gas, winch cars out of ditches and snowbanks, and move and transport vehicles around Prince Albert and nearby.
+Quan's Towing is a towing and roadside company at 251 13 St E, Prince Albert, Saskatchewan. We tow and rescue vehicles, boost batteries, deliver gas, winch cars out of ditches and snowbanks, and move and transport vehicles around Prince Albert and nearby.
 
 ## Why we do this
 
@@ -21,15 +21,15 @@ That means answering like a person, telling you honestly whether you need a tow 
 
 ## How we work
 
-- Straight prices. Ask what it'll cost and we'll tell you before we start.
+- Straight prices. Ask for the total price on the phone, before the truck heads out.
 
 - The right fix. If a boost will do, you get a boost, not a tow.
 
 - Careful hookups. Proper straps and attachment points. No rushing.
 
-- Safety first. Roadside work is dangerous. We set up so everyone goes home in one piece.
+- Safety first. Roadside work is dangerous. We work so everyone goes home in one piece.
 
-- Local knowledge. We know P.A.'s streets, back lanes and highways, so we can find you even when you're not sure where you are.
+- Help finding you. Not sure where you are? Your phone can work it out and put it in a text to us.
 
 5.0
 
@@ -45,19 +45,39 @@ Area: Prince Albert & nearby
 ---
 URL: https://vermarahulseo.github.io/quanstowing-preview/contact/
 Title: Contact Quan's Towing | 306-961-2231 | Prince Albert, SK
-Summary: Call Quan's Towing at 306-961-2231 or text us your GPS location in one tap. 251 13 St E, Prince Albert, SK S6V 1C8. Map and directions.
+Summary: Call Quan's Towing at 306-961-2231 or find your location on the map and text it to us. 251 13 St E, Prince Albert, SK S6V 1C8. Map and directions.
 
 # Contact Quan's Towing
 
-The fastest way to reach us is a phone call. Can't talk, or not sure where you are? Send us your location below.
+The fastest way to reach us is a phone call. Can't talk, or not sure where you are? Send us your location below. Someone hurt, a blocked lane, leaking fuel, smoke or fire? Call 911 first.
 
-Call 306-961-2231
+Call 306-961-2231Text us your location
 
-## Text us where you are
+## 
 
-This opens a text message on your phone with your map pin and details already filled in. Nothing is saved on this website.
+Wrong spot? Remove it
 
-Show the mapOpen in Google Maps
+© OpenStreetMapFind my location
+
+Not sure where you are? Tap the button, or tap the map. The map shows roads, not how far we drive.
+
+Open text message
+Call and read it out
+
+No reply within a few minutes? Please call. Nothing is sent until you press send on your phone.
+
+What happened?
+Won't start
+Stuck or in a ditch
+Out of gas
+Broke down or crashed
+Needs moving
+
+Street, landmark or vehicle (helps us find you)
+
+Your message: 
+
+Copy the message
 
 Phone: 306-961-2231
 
@@ -65,15 +85,17 @@ Before you need us: Save our number to your phone
 
 Address: Quan's Towing, 251 13 St E, Prince Albert, SK S6V 1C8
 
+Map: Open in Google Maps
+
 Google: Directions & reviews
 
-### When you call, tell us
+## When you call, tell us
 
 - Where you are (address, or highway and nearest landmark)
 
 - What you drive (make, model, colour)
 
-- What happened, and if anyone needs medical help
+- What happened
 
 - Where the vehicle should go, if it needs a tow
 
@@ -91,7 +113,7 @@ Search the questions
 ## About Quan's Towing
 
 ### What is the phone number for Quan's Towing?
-306-961-2231 (+1 306-961-2231). You can call or text it.
+306-961-2231 (+1 306-961-2231). Calling is the fastest way to reach us.
 
 ### Where is Quan's Towing located?
 251 13 St E, Prince Albert, SK S6V 1C8, Canada. Map and directions.
@@ -110,7 +132,7 @@ The price depends on distance, vehicle type and the situation: a straightforward
 ## When you're stuck
 
 ### What should I do while I wait for the tow truck?
-Get as far off the road as you safely can and turn on your hazards. On a highway, stay in your vehicle with your seatbelt on or move well away from traffic. In winter, check that the tailpipe is clear of snow before idling for heat, and keep your phone warm.
+Get as far off the road as you safely can and turn on your hazards. On a highway, stay in your vehicle with your seatbelt on or move well away from traffic. Leave the vehicle if there is smoke or fire. In winter, clear the tailpipe before you run the engine, and keep the engine off as much as you can. Keep your phone warm.
 
 ### Do I need a tow or just a boost?
 If you hear clicking or a slow crank, it's usually the battery and a boost will do. If the engine cranks normally but won't start, has warning lights, smoke or collision damage, you probably need a tow. Describe it on the phone and we'll help you decide.
@@ -119,10 +141,10 @@ If you hear clicking or a slow crank, it's usually the battery and a boost will 
 Yes. Our winching service recovers vehicles from ditches, snowbanks, mud and soft shoulders. If it can't be driven afterwards, we can tow it.
 
 ### I ran out of gas. Can you bring fuel?
-Yes. We bring enough fuel to get you to the nearest station. Tell us whether you need regular, premium or diesel. More on gas delivery.
+Yes. We bring fuel to you so you can drive to a station. Tell us whether you need regular, premium or diesel. More on gas delivery.
 
-### Can I send you my exact location?
-Yes. On our contact page, tap "Use my location" and your phone will open a text message to us with a Google Maps pin, your vehicle and the problem already filled in.
+### Can I send you my location?
+Yes. On our contact page, tap "Text us your location" and allow it. We fill in a text message with the place in words and a map pin. Check it, then press send. No reply in a few minutes? Call.
 
 ## Moving vehicles
 
@@ -134,149 +156,137 @@ Yes. Your mechanic, a dealership, a body shop, your home or a storage yard. It's
 
 ---
 URL: https://vermarahulseo.github.io/quanstowing-preview/
-Title: Towing in Prince Albert, SK – Quan's Towing | 306-961-2231
-Summary: Local tow truck and roadside help in Prince Albert, SK: towing, battery boosts, ditch pulls, gas delivery and vehicle transport. 5.0 on Google. Call 306-961-2231.
+Title: Towing in Prince Albert, SK | Quan's Towing 306-961-2231
+Summary: Stuck in Prince Albert? Call Quan's Towing at 306-961-2231 or text us your location. Towing, battery boosts, ditch pulls and gas delivery.
 
-# Stuck in Prince Albert? We'll come get you.
+# Towing in Prince Albert
 
-Towing, boosts, ditch pulls and gas from a local crew on 13th Street East. You get a price on the phone before we head out.
+Stuck? Call Quan's Towing. We do towing, battery boosts, ditch pulls and gas delivery in Prince Albert and nearby.
 
 Call 306-961-2231
 Text us your location
 
-5.0 on Google, 16 reviews
+Someone hurt, blocking a lane, fire or leaking fuel? Call 911 first.
 
-## What's going on?
-Someone hurt, or blocking a lane? Call 911 first.
+5.0 from 16 Google reviews
 
-- Won't start
+## 
 
-- Stuck in snow or a ditch
+Wrong spot? Remove it
 
-- Out of gas
+© OpenStreetMapFind my location
 
-- Broke down or crashed
+Not sure where you are? Tap the button, or tap the map. The map shows roads, not how far we drive.
 
-- Need it moved nearby
+Open text message
+Call and read it out
 
-- Going to another town
+No reply within a few minutes? Please call. Nothing is sent until you press send on your phone.
 
-### Sounds like a dead battery
-Clicking or a slow crank usually means the battery. A boost will normally get you going in a few minutes.
+What happened?
+Won't start
+Stuck or in a ditch
+Out of gas
+Broke down or crashed
+Needs moving
 
-Call nowText usHow it works
+Street, landmark or vehicle (helps us find you)
 
-## What we do
-Six jobs, one number: 306-961-2231. Not sure which one you need? Call and describe it.
+Your message: 
 
-### Towing
-Breakdowns, accidents and cars that aren't safe to drive, taken to the shop, home or yard you choose.
+Copy the message
+
+## While you wait
+
+- Be seen. Hazard lights on, as far off the road as you can get.
+
+- On a highway, stay in and stay buckled if the vehicle is in a safe spot. If you could be hit, or there is smoke, fire or leaking fuel, get out on the side away from traffic and move well back.
+
+- Clear the tailpipe first, if you can reach it safely. Snow in the exhaust can push carbon monoxide inside. Can't check it? Leave the engine off. Run the engine as little as you can, with a window open a crack.
+
+- Don't walk for help in a storm. Your vehicle is shelter, and it is easier to find than you are.
+
+Broke down on the highway Slid into a ditch
+
+## What do you need?
+
+### Breakdown towing
+It won't drive, or it isn't safe to. Tell us where it should go: a shop, your home or a yard.
 
 ### Battery boost
-At home, at work or in a parking lot. Our most common call in winter.
+It clicks, cranks slowly or does nothing.
 
-### Winching & ditch pulls
-Ditch, snowbank or mud. We pull you out slowly and carefully.
+### Ditch pulls and winching
+Ditch, snowbank or mud.
 
 ### Gas delivery
-Ran dry? Stay warm. We'll bring enough to reach a station.
+Ran dry? Tell us where you are.
 
 ### Short moves
-A non-running car moved out of the garage or to a shop down the road.
+Out of the garage, or to a shop across town.
 
 ### Vehicle transport
-Between towns, for a private sale, repairs, storage or a move.
+To or from another town.
 
-## Will it start tomorrow?
+## What to tell us when you call
 
-Slide to tonight's low and see what to do before bed.
+- Where you are. Street or landmark. On a highway: the number, your direction and the last town you passed.
 
-−30°C
-Tonight's low
+- What you drive. Make, model and colour.
 
-−45°0°
+- What happened. Clicking, smoke, stuck, or nothing at all.
 
-### Plug it in tonight
-Run the block heater for 2 to 4 hours before you drive. A battery that was weak in the fall often quits on a morning like this.
+- Where it should go, if it needs a tow.
 
-A rule of thumb, not a guarantee. Clicking in the morning? Call for a boost.
+Then ask for the total price and when a truck can get to you, before you agree.
 
-## You call, we give you a price, then the truck leaves
+306-961-2231
 
-You're talking to a Prince Albert business, not a national hotline. There's no app, no membership to buy, and you decide where your vehicle goes.
+## Where we work
 
-While you wait, keep your hazards on. In winter, make sure the tailpipe isn't blocked by snow before you idle for heat.
+Our base is at 251 13 St E in Prince Albert. We tow in the city. Outside it, call and ask if we can get to you.
 
-Already have a roadside plan? Check what it covers first. It might save you money.
+2: North to Christopher Lake, south to St. Louis
 
-Not sure where you are? Send a pin
+3: West to Shellbrook, east to Birch Hills
 
-### Have this ready when you call
+11: South-west to MacDowall and Duck Lake
 
-- Where you are: address, highway or landmark
+55: North-east to Meath Park
 
-- What you drive: make, model and colour
+Towns and neighbourhoods   About us
 
-- What it's doing: clicking, smoke, stuck, nothing
+## Good to know
 
-- Where you'd like it to go
+- Car won't start in the cold
 
-## Prince Albert, and the roads around it
+- How to boost a battery safely
 
-We're based at 251 13 St E and cover the whole city, plus nearby towns, lake country and highways 2, 3, 11 and 55. Outside the city, call and we'll tell you straight whether we can get to you.
+- Stuck in snow: how to get out
 
-See where we goDirections
+- After a collision in Saskatchewan
 
-5.0
+- What a tow costs, and what to ask
 
-## What customers say
-16 reviews on Google
+- Winter car kit checklist
 
-Read reviewsLeave a review
+All guides
 
-## Before it goes wrong
-Straight advice for Saskatchewan roads. See all guides
-
-### Car won't start in the cold?
-What the clicking means, and when a boost won't help.
-
-- 
-### Slid into a ditch?
-Five steps to get out without damage.
-
-- 
-### Winter car emergency kit
-A checklist for your trunk.
-
-- 
-### How much does a tow cost?
-What changes the price, and what to ask.
-
-- 
-### Broke down on the highway?
-Where to stop, and what to tell us.
-
-- 
-### How to choose a tow company
-What to check before anyone hooks up.
-
-## Quick answers
-
-Quan's Towing is a towing and roadside assistance company at 251 13 St E, Prince Albert, Saskatchewan S6V 1C8. Call 306-961-2231 for towing, battery boosts, winching, gas delivery, short moves and vehicle transport.
-
-More questions and answers
+## Questions
 
 ### Who do I call for a tow truck in Prince Albert?
-Call Quan's Towing at 306-961-2231. We're at 251 13 St E and handle towing, battery boosts, winching, gas delivery, short moves and vehicle transport.
+Call Quan's Towing at 306-961-2231. We are at 251 13 St E and do towing, battery boosts, winching, gas delivery, short moves and vehicle transport.
 
-### Can you boost my battery when it's really cold?
-Yes, it's our most common winter call. We'll come to your driveway, workplace, a parking lot or the roadside.
+### I don't know where I am. What now?
+Tap "Text us your location" on this page and allow it. We put the spot into words and fill in a text with a map pin. Check it, then press send. Or call and read it out. No reply in a few minutes? Call.
 
-### Do you pull cars out of ditches?
-Yes. Ditches, snowbanks, mud and soft shoulders. If it can't be driven afterwards, we can tow it too.
+### Can you boost my battery when it is really cold?
+Call and tell us where the vehicle is. We boost at homes, workplaces, parking lots and roadsides. Never boost a frozen, cracked or swollen battery: it can explode. Tell us if you think it is frozen.
 
 ### How much does a tow cost?
-It depends on the distance, the vehicle and the situation. Call, tell us what happened, and ask for a price before we head out.
+It depends on the distance, the vehicle and where it is. Call, tell us what happened, and ask for the total price before the truck heads out. What changes the price
+
+All questions
 
 ---
 URL: https://vermarahulseo.github.io/quanstowing-preview/privacy/
@@ -289,7 +299,7 @@ Short version: there are no accounts, no advertising cookies and no forms that s
 
 ## Your location
 
-If you tap "Use my location", your phone asks for permission. Your position is only used to fill in a text message on your own phone. Nothing reaches us until you press send in your messages app.
+If you tap "Text us your location", your phone asks for permission. Your position is only used to fill in a text message on your own phone. Nothing reaches us until you press send in your messages app.
 
 ## Texts and calls
 
@@ -301,9 +311,9 @@ The winter kit checklist remembers your ticks in your own browser. The site also
 
 ## Other companies
 
-- Google Fonts supplies the lettering, so Google receives your IP address when a page loads.
+- Our lettering and our location map are part of this website. They load nothing from other companies.
 
-- Google Maps loads only if you press "Show the map".
+- Google Maps opens only if you tap a link to it. The road map on our own pages is part of the website and sends nothing to Google.
 
 - Our web host may keep standard server logs, like any website.
 
@@ -314,17 +324,43 @@ Call 306-961-2231 or visit us at 251 13 St E, Prince Albert, SK S6V 1C8.
 ---
 URL: https://vermarahulseo.github.io/quanstowing-preview/service-area/
 Title: Service Area: Prince Albert and Nearby | Quan's Towing
-Summary: Quan's Towing covers all of Prince Albert, SK plus nearby communities and highways 2, 3, 11 and 55. See where we go and call 306-961-2231.
+Summary: Towing in Prince Albert, SK and on highways 2, 3, 11 and 55 around it. See where you are on our map, then call or text 306-961-2231.
 
 # Towing in Prince Albert and nearby
 
-We're on 13th Street East and cover all of Prince Albert, plus nearby towns, lake country and the highways in between.
+Our base is on 13th Street East in Prince Albert. Outside the city? Call and ask if we can reach you.
 
-Call 306-961-2231Text your location
+Call 306-961-2231Text us your location
 
-Quan's Towing serves the City of Prince Albert, Saskatchewan and the surrounding area. Outside city limits? Call 306-961-2231 with your location and we'll tell you straight whether we can get to you.
+## 
 
-## All of Prince Albert
+Wrong spot? Remove it
+
+© OpenStreetMapFind my location
+
+Not sure where you are? Tap the button, or tap the map. The map shows roads, not how far we drive.
+
+Open text message
+Call and read it out
+
+No reply within a few minutes? Please call. Nothing is sent until you press send on your phone.
+
+What happened?
+Won't start
+Stuck or in a ditch
+Out of gas
+Broke down or crashed
+Needs moving
+
+Street, landmark or vehicle (helps us find you)
+
+Your message: 
+
+Copy the message
+
+Quan's Towing is based at 251 13 St E in Prince Albert, Saskatchewan. We tow in the city. For the towns and highways around it, call 306-961-2231, say where you are and ask if we can get to you.
+
+## In Prince Albert
 
 North of the river or south, East Flat to West Hill:
 
@@ -356,7 +392,7 @@ North of the river or south, East Flat to West Hill:
 
 ## Nearby communities
 
-Breakdowns don't stop at city limits. These are some of the places around P.A. that are within reach. Don't see yours? Call anyway.
+These places are around the city. How far we can come depends on distance, roads and time of day, so please call and ask.
 
 - MacDowall
 
@@ -382,8 +418,6 @@ Breakdowns don't stop at city limits. These are some of the places around P.A. t
 
 - Buckland
 
-Trips outside the city depend on distance, roads and time of day. Please call to confirm. If someone else is closer, we'll tell you.
-
 ## Highways
 
 - Highway 2 north toward Christopher Lake, south toward St. Louis
@@ -396,11 +430,233 @@ Trips outside the city depend on distance, roads and time of day. Please call to
 
 On a highway and not sure exactly where? Note which way you were heading and the last town or sign you passed, or just text us your GPS pin.
 
-Show the mapOpen in Google Maps
-
 Our base: 251 13 St E, Prince Albert, SK S6V 1C8
 
+Map: Open in Google Maps
+
 Phone: 306-961-2231
+
+---
+URL: https://vermarahulseo.github.io/quanstowing-preview/guides/after-a-collision-saskatchewan/
+Title: What to Do After a Collision in Saskatchewan
+Summary: Calm steps for Saskatchewan drivers after a collision: when to call 911 or police, what details to share, SGI claims, and towing choices.
+
+# What to do after a collision in Saskatchewan
+
+Follow these simple steps right after a crash to stay safe, meet Saskatchewan rules, and keep control of where your car goes.
+
+Updated January 1, 2027
+
+## Quick answer
+
+Turn on your hazard lights and call 911 if anyone is hurt, there is fire, leaking fuel, or a blocked lane. Call police before a tow truck moves a vehicle that cannot be driven. Share your name, address, licence, and plate, then report the claim to SGI.
+
+## First steps at the scene
+
+This guide is based on the SGI Driver's Handbook. It is general information only. Police and SGI have the last word on what applies to your crash.
+
+Take a breath and check for immediate danger before you step out of the car:
+
+- Turn on your hazard lights right away so other drivers can see you.
+
+- Call 911 if anyone is hurt, there is smoke or fire, fuel is leaking, or a lane is blocked.
+
+- Smoke, fire or a fuel leak? Get everyone well away from the vehicle and from traffic.
+
+- Turn off the ignition if fuel has spilled, and do not smoke near the crash.
+
+- Stay away from moving traffic while you wait for help.
+
+## When you must call police
+
+In Saskatchewan, police must be told right away when any of these happen:
+
+- Someone is injured or killed.
+
+- The crash is a hit and run.
+
+- A driver seems impaired.
+
+- A vehicle from outside Saskatchewan is involved.
+
+- A vehicle has to be towed from the scene.
+
+If your car cannot be driven, call police before the tow truck moves it. Ask police whether the car may be moved first. Do not rush to clear the scene before you get that answer.
+
+## What details to share
+
+Always give these details to the other people involved, no matter how small the damage looks:
+
+- Your full name and address.
+
+- Your driver's licence number.
+
+- Your licence plate number.
+
+- Your insurer details too, if a vehicle from outside Saskatchewan is involved.
+
+Ask the other driver or drivers for the same details so everyone has matching records.
+
+## Notes, photos, and staying calm
+
+Cold weather and stress make it easy to forget things later. Write down these details while you are still at the scene, or save them on your phone:
+
+- Every licence plate number involved in the crash.
+
+- Names and phone numbers of any witnesses.
+
+- Photos of the scene, the vehicles, and the road. Take photos only from a safe place, away from traffic.
+
+Do not argue about fault. Keep things calm and polite. Do not take money or offer money on the spot to settle the crash.
+
+## Reporting your claim to SGI
+
+Report your claim to SGI online, at an SGI claims centre, or by phone at 1-844-855-2744. Keep your notes, photos, and any police details handy when you make your report.
+
+If you want to check the full rules, read the SGI Driver's Handbook page on collisions directly.
+
+## Choosing where your car goes
+
+Once police say the car can be moved, slow down and make clear choices before it is loaded onto a truck. Write down what you agree to before the truck drives away:
+
+- Name the destination yourself. Tell the driver the repair shop or address where you want the car to go.
+
+- Ask for the total price. Find out the full cost and ask what extras can add to the bill.
+
+- Ask about storage fees if the car is going to a compound instead of your home or shop.
+
+- Write down who took it. Note the company name, the driver, and the exact place your car is going.
+
+- Keep the receipt for your records and your claim.
+
+- Take your things out of the car before it leaves the scene.
+
+For more on how tow bills work, read our guide on towing costs in Prince Albert so you know what to ask on the phone.
+
+## Need a tow in Prince Albert?
+
+If your car cannot be driven after a crash in Prince Albert, call police first and check whether it may be moved. Once you have the go-ahead, call Quan's Towing at 306-961-2231 and ask if we can help with our towing service.
+
+Remember, this page is general information only. Rules can change, and every crash is different. Police and SGI always have the last word on what you must do.
+
+## Common questions
+
+### Do I have to report a small crash in a parking lot?
+You still must share your name, address, driver's licence number, and plate number, whatever the damage. Call police right away if any police rule applies, such as injury, hit and run, or towing. SGI and police have the last word.
+
+### Can I offer to pay the other driver cash instead of calling SGI?
+Do not take or offer money on the spot. Share your details and keep your own notes instead. Contact SGI online, at a claims centre, or at 1-844-855-2744 if you are not sure what comes next.
+
+### What if the other driver leaves the scene without stopping?
+A hit and run must be reported to police right away. Stay safe and do not chase the other vehicle. Write down anything you remember about the plate or car, ask any witnesses for their phone numbers, and call police.
+
+### Need help now?
+306-961-2231Tell us where you are and what happened. Someone hurt? Call 911 first.
+Call now
+
+Accident towingWhat a tow costsChoosing a tow company
+
+---
+URL: https://vermarahulseo.github.io/quanstowing-preview/guides/car-stuck-in-snow/
+Title: Car Stuck in Snow: How to Get Out Safely | Quan's Towing
+Summary: Stuck in snow on a street, driveway, parking lot, or back lane? Check your tailpipe first, follow safe steps to get free, and know when to stop.
+
+# Car stuck in snow: how to get out
+
+If your car is stuck on a street, driveway, parking lot, or back lane, follow these calm steps to get free without hurting yourself or your car.
+
+Updated January 1, 2027
+
+## Quick answer
+
+Blocking a lane, someone hurt, fuel leaking, smoke or fire? Call 911 first. Away from traffic, clear snow from the tailpipe before you run the engine. Dig out around the drive wheels and under the frame, straighten the front wheels, and spread sand, gravel, or non-clumping kitty litter for grip. Use gentle gas in the lowest gear, and stop after a few tries.
+
+## Check safety first
+
+This guide is for a car stuck on a street, driveway, parking lot, or back lane. If you are on a highway or in a ditch, read our guide on what to do if you slid into a ditch instead.
+
+- Clear the tailpipe before you run the engine. Snow blocking the exhaust pipe can push carbon monoxide gas inside the car.
+
+- Check traffic. Stop right away if you are close to moving cars or trucks.
+
+- Watch for trouble signs. Stop if you smell burning or if a warning light comes on your dash.
+
+## Safe steps to get out of snow
+
+Do not hit the gas hard. Spinning tires melt snow into slick ice and dig you in deeper.
+
+- Dig out the wheels and belly. Clear snow from in front of and behind the drive wheels. Scrape snow out from under the car too, so the frame does not sit on packed snow.
+
+- Straighten the front wheels. Tires roll much easier straight ahead than turned to the side.
+
+- Add grip. Spread sand, gravel, or non-clumping kitty litter right in front of the drive wheels.
+
+- Keep everyone clear. Nobody should stand in front of, behind, or beside a spinning wheel. Tires can throw ice or gravel, and the car can lurch forward or back.
+
+- Check traction control. If your owner's manual allows it, turn traction control off for the moment so the wheels can turn. Turn it back on once you are free.
+
+- Use gentle gas. Shift into the lowest gear and press the gas pedal softly.
+
+- Rock gently, only a few times. Shift between drive and reverse with light gas. Always let the wheels stop completely before you change gear. Rocking too hard or too long can overheat the transmission.
+
+Stop after a few tries. If the car is not moving after a few calm attempts, stop. Digging deeper or heating the transmission makes the job harder and risks damage.
+
+## Why a pull from a friend's truck goes wrong
+
+It is tempting to ask a friend with a truck to pull you out. In packed snow, a hard pull can go wrong fast.
+
+- Straps and hooks can break and fly back fast. That can hurt someone standing near either vehicle.
+
+- Hook points can tear off a car under a hard pull, leaving more damage than a stuck tire.
+
+## When to call for a winch-out
+
+Stop trying to drive out and call for a winch-out if:
+
+- The belly of the car is resting hard on packed snow or ice.
+
+- You tried a few gentle rocks and the car did not budge.
+
+- You are close to moving traffic. If you block a lane, call 911 first.
+
+- You smell burning, hear strange noises, or see a warning light.
+
+- You are tired, cold, or unsure what is under the snow.
+
+## What to say when you call
+
+Call Quan's Towing at 306-961-2231 and ask if we can help with a winch-out. Having these details ready makes the call quick and clear:
+
+- Where you are, such as the street name, nearest cross street, or address. You can also send your location from your phone.
+
+- The make, model, and colour of your car.
+
+- How it is stuck, such as belly-down in a snowbank, in a back lane rut, or parked in a driveway.
+
+- Which way the car faces and if another car can reach it.
+
+- Whether the car still runs and if there is any damage you can see.
+
+You do not need to know the exact name of the problem. Just describe what you see around the tires and under the car. Call and ask what options make sense for where you are parked.
+
+While you wait, stay safe from traffic. If you sit in the car to stay warm, run the engine as little as you can, and only if you are sure the tailpipe is clear.
+
+## Common questions
+
+### Why should I use non-clumping kitty litter instead of regular litter?
+Regular clumping litter turns into slick clay mud when it gets wet under your tires. That can make you spin even worse. Non-clumping clay litter, sand, or fine gravel stays gritty and helps tires grab the snow.
+
+### Which wheels are the drive wheels on my car?
+It depends on your car. Front-wheel drive powers the front tires, rear-wheel drive powers the back, and all-wheel drive powers all four. Check your owner's manual if you are not sure which ones to clear first.
+
+### Can I leave the car running to stay warm while I wait?
+Only for short times, with the tailpipe clear of snow and a window open a crack. Carbon monoxide has no smell. Check the tailpipe again when snow is drifting, but only if you can reach it away from traffic. If you can't be sure it is clear, leave the engine off.
+
+### Need help now?
+306-961-2231Tell us where you are and what happened. Someone hurt? Call 911 first.
+Call now
+
+Slid into a ditchDitch pulls and winchingWinter car kit
 
 ---
 URL: https://vermarahulseo.github.io/quanstowing-preview/guides/car-wont-start-in-cold/
@@ -409,25 +665,29 @@ Summary: Car won't start at minus thirty in Prince Albert? How to tell if it's t
 
 # Car won't start in the cold? Here's what to do
 
-A plain-English guide for Prince Albert winters, from a local tow and roadside crew.
+A plain-English guide for Prince Albert winters.
 
-Updated December 27, 2026 · 4 min read
+Updated January 1, 2027 · 4 min read
 
 ## Quick answer
 
-If you hear clicking or a slow crank, it's almost always a weak battery and a boost will get you going. If the engine cranks normally but won't fire, it's more likely fuel or ignition, and you may need a tow. In Prince Albert, call Quan's Towing at 306-961-2231 for either.
+If you hear clicking or a slow crank, it's most often a weak battery, and a boost usually gets you going. If the engine cranks normally but won't fire, it's more likely fuel or ignition, and you may need a tow. In Prince Albert, call Quan's Towing at 306-961-2231 for either.
 
 ## 1. Listen to what it's doing
 
-- Fast clicking, dash lights dim: battery is too weak. Boost it.
+- Fast clicking, dash lights dim: often a weak battery. Check that it is safe to boost first (see below).
 
 - One loud click, then nothing: could be the battery, a bad connection or the starter. Try a boost first.
 
-- Slow, grinding crank: weak battery plus thick cold oil. A boost usually works.
+- Slow cranking: a weak battery or thick cold oil. A boost often helps.
+
+- Metal grinding noise: stop trying. Have the starter checked.
 
 - Normal crank, won't catch: fuel, ignition or a sensor. A boost won't fix it. You'll likely need a tow to a shop.
 
 - Nothing at all, no lights: dead battery or a loose or corroded terminal.
+
+Is the battery frozen, cracked or swollen? Never boost it. It can explode. A frozen battery can look normal, so if it sat dead in deep cold and you are not sure, don't connect the cables. Call for help.
 
 ## 2. Don't make it worse
 
@@ -437,27 +697,37 @@ If you hear clicking or a slow crank, it's almost always a weak battery and a bo
 
 - Don't pour hot water on the engine or battery. It refreezes and can crack things.
 
-- If you're idling to stay warm, make sure the tailpipe isn't blocked by snow.
+- Clear snow from the tailpipe before you run the engine, if you can do it away from traffic, and never run it in a closed garage.
 
 ## 3. Plug in before it happens again
 
-Most no-starts we see in Prince Albert could have been avoided with a block heater. A common Saskatchewan rule of thumb:
+A block heater keeps the engine easier to turn over. A common Saskatchewan rule of thumb:
 
 - Plug in when it's around -15°C or colder.
 
-- 2 to 4 hours before you drive is usually enough. A $15 outdoor timer saves power.
+- 2 to 4 hours before you drive is usually enough. An outdoor timer saves power.
 
 - Check your cord every fall. Chewed or cracked cords are common and won't heat anything.
+
+### Will it start tomorrow?
+
+Slide to tonight's low: −30°C
+
+Plug it in tonight, Run the block heater for 2 to 4 hours before you drive. A battery that was weak in the fall often quits on a morning like this.
+
+A rule of thumb, not a guarantee.
 
 ## 4. Know when your battery's done
 
 Batteries usually last about 3 to 5 years in our climate. If yours is in that range and needed a boost, get it load-tested at a parts store or shop. Most will do it quickly. A battery that's dying will often fail again on the next cold snap.
 
+Have cables? Read how to boost a battery safely.
+
 ## 5. After a boost
 
 Drive for at least 20–30 minutes on the highway or around town so the alternator can recharge the battery. Don't shut it off at the first stop. If it dies again the next day, have the battery and alternator tested.
 
-Stuck right now in Prince Albert?, Call 306-961-2231 or text us your location. We'll come boost it, or tow it if it needs a shop.
+Stuck right now in Prince Albert?, Call 306-961-2231 or text us your location. Ask about a boost or a tow. Texted and no reply? Call.
 
 ## Common questions
 
@@ -485,10 +755,10 @@ Summary: What to do if your vehicle breaks down on Highway 2, 3, 11 or 55 near P
 
 Traffic is the biggest danger when you're stopped on a highway. Here's how to stay out of its way until help arrives.
 
-Updated December 27, 2026 · 3 min read
+Updated January 1, 2027 · 3 min read
 
 ## Quick answer
-Pull as far onto the shoulder as you can, turn on your hazards, and call 911 if anyone is hurt or you're blocking a lane. Stay buckled in, or wait well away from the road. Then call for a tow. Near Prince Albert, that's Quan's Towing at 306-961-2231.
+Pull as far onto the shoulder as you can, turn on your hazards, and call 911 if anyone is hurt, you're blocking a lane, fuel is leaking, or there is smoke or fire. Stay buckled in if the vehicle is in a safe spot. Get out and well away if it could be hit, or for smoke, fire or a fuel leak. Then call for a tow. Near Prince Albert, that's Quan's Towing at 306-961-2231.
 
 ## 1. Get off the road if it still rolls
 
@@ -506,7 +776,9 @@ Ease onto the shoulder, or better, an approach or a side road. A flat tire is wo
 
 In the cold, or with traffic close by, staying in the vehicle with your seatbelt on is usually best. If you're stopped somewhere you could be hit, get out on the side away from traffic and stand well back.
 
-In winter, check that the tailpipe is clear of snow before you idle for heat.
+Smoke, fire or a fuel smell? Get everyone out and well away, and call 911. In winter, clear the tailpipe of snow before you run the engine, but only if you can reach it away from traffic. If you can't check it, leave the engine off. When it runs, open a window a little on the side away from the wind, and run it as little as you can.
+
+Help has arrived? Drivers in Saskatchewan must slow to 60 km/h when they pass a tow truck stopped with its lights flashing. Not everyone does, so stay clear of the traffic side. (SGI Driver's Handbook)
 
 ## 4. Tell us where you are
 
@@ -534,16 +806,98 @@ Stopped on a highway right now?, Call 306-961-2231 with your highway, direction 
 Usually yes, buckled in with your hazards on, especially in the cold. If you could be hit where you are, get out on the side away from traffic and stand well back.
 
 ### Who tows on the highways around Prince Albert?
-Quan's Towing is based in Prince Albert and takes calls on highways 2, 3, 11 and 55 near the city. Call 306-961-2231 to confirm for your location.
+Quan's Towing is based in Prince Albert. Highways 2, 3, 11 and 55 meet here. Call 306-961-2231 and ask if we can reach you.
 
 ### How do I tell a tow truck where I am on a highway?
 Give the highway number, the direction you were driving and the last town or sign you passed, or text a map pin from the contact page on the Quan's Towing website.
 
 ### On the shoulder?
-306-961-2231Quoted on the phone, before we head out.
+306-961-2231Ask for the total before we head out.
 Call now
 
 Slid into a ditch?What a tow costsWinter car kitWinching & ditch pullsGas delivery
+
+---
+URL: https://vermarahulseo.github.io/quanstowing-preview/guides/how-to-boost-a-car-battery/
+Title: How to Boost a Car Battery in the Cold | Quan's Towing
+Summary: Step-by-step guide to boosting a car battery safely in the cold. Learn when not to boost, the right clamp order, and what to do after it starts.
+
+# How to boost a car battery in the cold
+
+Follow these calm, safe steps to boost a dead battery with booster cables, and know when to stop and call for help.
+
+Updated January 1, 2027
+
+## Quick answer
+
+Never boost a frozen, cracked, swollen or leaking battery. If a dead battery sat in deep cold and you can't rule out that it is frozen, don't connect the cables. Call for help. If it is safe: both cars off and not touching, red to plus on the dead battery, red to plus on the good one, black to minus on the good one, last black clamp to bare engine metal on the dead car.
+
+## When not to boost a battery
+
+Stop and check the dead battery before you open the cables. A dead battery can freeze in deep cold. Never boost a battery that is frozen, cracked, bulging, or leaking. It can explode and cause bad burns.
+
+- If you see ice, a swollen case, or smell rotten eggs, leave it alone and call for help.
+
+- Never use an electric vehicle to boost another car. For hybrids and electric vehicles, follow your owner's manual or call for help.
+
+- Your owner's manual always wins if its steps differ from this guide. Some cars have special boost points under the hood instead of battery posts.
+
+## How to boost step by step
+
+Follow these steps in this exact order. Take your time, especially with cold hands.
+
+- Park and turn both cars off. Park the working car close to the dead car, but make sure they do not touch. Put both cars in park, outdoors, with the tailpipes clear of snow. Never run an engine in a closed garage. Turn off both engines, plus all lights and heaters.
+
+- Protect yourself. Put on eye protection and gloves. Do not smoke or have open flames near either battery.
+
+- Connect red to the dead battery. Clamp one red clamp onto the positive (+) post of the dead battery.
+
+- Connect red to the good battery. Clamp the other red clamp onto the positive (+) post of the good battery.
+
+- Connect black to the good battery. Clamp one black clamp onto the negative (-) post of the good battery.
+
+- Connect black to bare metal on the dead car. Clamp the last black clamp onto bare, unpainted metal on the engine of the dead car, away from the battery. A spark near a battery can light the gas it makes.
+
+- Start the working car. First keep cables, hands and loose clothing clear of fans and belts. Let it run for a few minutes so some power moves into the dead battery.
+
+- Try starting the dead car. Turn the key or press start for 10 seconds at most. If it does not start, wait a full minute before you try again.
+
+- Remove the cables in reverse order. Once the dead car runs, take off the black clamp from the metal on the dead car first. Next, remove the black clamp from the good battery. Then take off the red clamp from the good battery. Last, remove the red clamp from the other car. Keep the clamps apart so they never touch each other.
+
+## After the boost
+
+Do not shut the car off right away. Drive it for 20 to 30 minutes so the battery can charge up. A short drive may not charge it fully, especially when it is cold outside.
+
+Put the battery cables away carefully once you park in a safe spot. If the battery dies again soon, have both the battery and the alternator tested at a shop. A fresh boost only gets you moving once. It does not fix a weak battery or charging problem.
+
+## When a boost will not help
+
+Sometimes the battery is not the problem. If the engine cranks normally when you turn the key, but it does not catch and run, more boosts will not fix it. Stop trying so you do not drain the battery or wear down the starter.
+
+Read our guide if your car will not start in the cold before you try again.
+
+## Need help in Prince Albert?
+
+You should not guess with a frozen battery, a hybrid, or cables you do not trust. If you are stuck in Prince Albert without another car or safe cables, call and ask about our battery boost service.
+
+When you call Quan's Towing at 306-961-2231, share where the car is parked, the make and model, and if the hood is easy to reach. Call and ask if we can help with a boost or a tow. Stay somewhere warm and safe while you wait for help.
+
+## Common questions
+
+### How can I tell which battery post is positive?
+Look on the battery case beside each post. The positive post has a plus sign and often a red cover. The negative post has a minus sign. If the marks are dirty or hidden, check your owner's manual.
+
+### Can I boost a car while it is snowing?
+Brush snow away from the top of both batteries first, and wear dry gloves. Keep snow off the clamps. Never boost a cracked, leaking, swollen or frozen battery. If the battery looks damaged or frozen, stop and call for help.
+
+### What if the dead car's battery is in the trunk or under a seat?
+Many cars with hidden batteries have special boost points under the hood instead. Check your owner's manual before you connect anything. It will show you the right spots to clip the red and black clamps safely.
+
+### Need help now?
+306-961-2231Tell us where you are and what happened. Someone hurt? Call 911 first.
+Call now
+
+Car won't start in the coldBattery boost service
 
 ---
 URL: https://vermarahulseo.github.io/quanstowing-preview/guides/how-to-choose-a-tow-company/
@@ -554,7 +908,7 @@ Summary: Seven things to check before you hire a tow truck in Prince Albert, SK:
 
 You're cold, you're late and you just want it gone. Two minutes of questions now can save an argument later.
 
-Updated December 27, 2026 · 3 min read
+Updated January 1, 2027 · 3 min read
 
 ## Quick answer
 Get the total price before the truck leaves, ask what could add to it, confirm where your vehicle is going, and check recent Google reviews. If a company won't answer those on the phone, call another one.
@@ -595,7 +949,7 @@ Take a photo of the truck and the vehicle before it's loaded, and write down whe
 
 ## How we answer those questions
 
-Quan's Towing is at 251 13 St E in Prince Albert and rated 5.0 on Google from 16 reviews. We quote on the phone before we head out, and you choose where your vehicle goes. More on what changes the price of a tow.
+Quan's Towing is at 251 13 St E in Prince Albert and rated 5.0 on Google from 16 reviews. Ask us for the total price on the phone, and tell us where your vehicle should go. More on what changes the price of a tow.
 
 Want to put us to the test?, Call 306-961-2231 and ask us all seven.
 
@@ -608,32 +962,41 @@ Ask for the total price, what could add to it, where the vehicle will be taken, 
 With Quan's Towing, yes: your mechanic, a body shop, a dealership, your home or a storage yard. If police or an insurer are involved, ask them how it works in your case.
 
 ### Is a local tow company better than a roadside plan?
-It depends. If you already have a plan, check its coverage and distance limits first. If you do not, calling a local company directly means no membership and a price up front.
+It depends. If you already have a plan, check its coverage and distance limits first. If you do not, calling a local company directly means no membership, and you can ask for the price first.
 
 ### Ask us for a price
-306-961-2231Quoted on the phone, before we head out.
+306-961-2231Ask for the total before we head out.
 Call now
 
 Slid into a ditch?What a tow costsWinter car kitTowing
 
 ---
 URL: https://vermarahulseo.github.io/quanstowing-preview/guides/
-Title: Winter Driving & Roadside Guides, Prince Albert | Quan's Towing
-Summary: Practical guides for Prince Albert drivers: cars that won't start in the cold, sliding into a ditch, winter emergency kits and what a tow costs.
+Title: Winter & Roadside Guides, Prince Albert | Quan's Towing
+Summary: Plain guides for Prince Albert drivers: no-starts in the cold, boosting a battery, stuck in snow or a ditch, highway breakdowns, collisions and tow costs.
 
 # Guides for Prince Albert drivers
 
-Straight, practical advice from a local tow crew for the stuff that goes wrong on Saskatchewan roads, especially in winter.
+Straight, practical advice for the stuff that goes wrong on Saskatchewan roads, especially in winter.
 
 Winter
 ## Car won't start in the cold?
 What the clicking means, block heater tips, and when a boost won't help.
 On the road
 ## Slid into a ditch? What to do
-Stay safe, stay warm, tell us where you are, and get out without extra damage.
+Stay safe, stay warm, tell us where you are, and get out safely.
 Highway
 ## Broke down on the highway?
 Where to stop, where to wait, and how to tell us where you are.
+Winter
+## Car stuck in snow?
+How to get out of a snowbank, and when to stop trying.
+Winter
+## How to boost a car battery
+The safe cable order, and when you must not boost.
+After a crash
+## After a collision in Saskatchewan
+When police must be told, what to write down, and where the car goes.
 Checklist
 ## Winter car emergency kit
 A tickable checklist that remembers what you've packed.
@@ -653,15 +1016,15 @@ Summary: Step-by-step: what to do if your car slides into a ditch or snowbank ne
 
 It happens to good drivers every winter on Saskatchewan roads. Here's how to stay safe and get out without extra damage.
 
-Updated December 27, 2026 · 4 min read
+Updated January 1, 2027 · 4 min read
 
 ## Quick answer
 
-Check that everyone's okay (call 911 if not). Turn on your hazards, stop spinning the tires, make sure the tailpipe is clear before idling for heat, and stay in the vehicle if you're near traffic. Then call for a winch-out. Near Prince Albert, that's Quan's Towing at 306-961-2231.
+Call 911 first if anyone is hurt, the vehicle blocks a lane, fuel is leaking, or there is smoke or fire. Turn on your hazards and stop spinning the tires. Keep the engine off until you have safely checked that the tailpipe is clear of snow. Stay in the vehicle unless it could be hit. For leaking fuel, smoke or fire, get everyone well away from it and from traffic. Then call for a winch-out. Near Prince Albert, that's Quan's Towing at 306-961-2231.
 
 ## Step 1: Make sure everyone's okay
 
-If anyone is hurt, the vehicle is blocking a lane, or there's fuel leaking, call 911 first. Everything else can wait.
+If anyone is hurt, the vehicle is blocking a lane, or fuel is leaking, or there is smoke or fire, call 911 first. Everything else can wait.
 
 ## Step 2: Be seen
 
@@ -673,15 +1036,17 @@ If anyone is hurt, the vehicle is blocking a lane, or there's fuel leaking, call
 
 ## Step 3: Stop spinning the tires
 
-It's tempting to floor it. Don't. Spinning polishes the snow into ice, digs the tires deeper and can overheat the transmission. One or two gentle tries to rock it out are fine. If it's not moving, it's time for a winch.
+It's tempting to floor it. Don't. Spinning polishes the snow into ice, digs the tires deeper and can overheat the transmission. If the vehicle is tilted, damaged, on a steep slope or could slide toward traffic, don't try to drive it out at all. On flat ground, one or two gentle tries are enough. If it doesn't move, it needs a winch.
 
 ## Step 4: Stay warm, safely
 
-- Clear the tailpipe before you run the engine. A blocked exhaust can push carbon monoxide into the car.
+- Clear the tailpipe before you run the engine, but only if you can reach it away from traffic. A blocked exhaust can push carbon monoxide into the car. Can't check it? Leave the engine off. Check again if snow is drifting.
 
-- Run the engine for about 10 minutes every half hour, with a window cracked slightly.
+- Keep the engine off as much as you can. When you run it for heat, open a window a little on the side away from the wind.
 
-- Stay with the vehicle. It's shelter, and it's what rescuers look for.
+- Headache, dizzy or sick? That can be carbon monoxide. Turn the engine off, get fresh air and call 911.
+
+- Stay with the vehicle, unless it could be hit or there is leaking fuel, smoke or fire. It's shelter, and it's what rescuers look for.
 
 - Keep your phone warm in an inside pocket. Cold drains phone batteries fast.
 
@@ -709,7 +1074,7 @@ Often, yes. Check for leaks, warning lights, steering that pulls, and damaged ti
 Quan's Towing winches vehicles out of ditches, snowbanks and mud around Prince Albert. Call 306-961-2231.
 
 ### Stuck right now?
-306-961-2231Hazards on. Stay in the vehicle if you're near traffic.
+306-961-2231Hazards on. Stay inside, belt on, unless the vehicle could be hit, or there is leaking fuel, smoke or fire.
 Call now
 
 Winter car kitWon't start in the coldWhat a tow costsGuide: highway breakdowns
@@ -717,17 +1082,17 @@ Winter car kitWon't start in the coldWhat a tow costsGuide: highway breakdowns
 ---
 URL: https://vermarahulseo.github.io/quanstowing-preview/guides/towing-cost-prince-albert/
 Title: How Much Does a Tow Cost in Prince Albert? | Quan's Towing
-Summary: What affects the cost of a tow in Prince Albert, SK, what to ask before you agree, and how insurance or roadside plans fit in. Straight answers from a local tow crew.
+Summary: What affects the cost of a tow in Prince Albert, SK, what to ask before you agree, and how insurance or roadside plans fit in. From Quan's Towing.
 
 # How much does a tow cost in Prince Albert?
 
 There's no single price for a tow, but there's no mystery either. Here's what changes the cost and what to ask before you say yes.
 
-Updated December 27, 2026 · 4 min read
+Updated January 1, 2027 · 4 min read
 
 ## Quick answer
 
-The price of a tow in Prince Albert depends mainly on distance, the vehicle, where it is (driveway, city street, highway, ditch) and what it needs (a hook-up, a winch-out or both). Always ask for a price before the truck heads out. At Quan's Towing, call 306-961-2231 and we'll quote it on the phone.
+The price of a tow in Prince Albert depends mainly on distance, the vehicle, where it is (driveway, city street, highway, ditch) and what it needs (a hook-up, a winch-out or both). Always ask for a price before the truck heads out. At Quan's Towing, call 306-961-2231 and ask for the total price.
 
 ## What changes the price
 
@@ -743,7 +1108,7 @@ Timing: Ask whether late-night or holiday calls are priced differently.
 
 ## Maybe you don't need a tow at all
 
-A lot of calls that start as "I need a tow" end up being a dead battery or an empty tank. A boost or gas delivery is quicker and costs less. Describe what the vehicle is doing and we'll tell you honestly what it needs.
+Sometimes the problem is only a dead battery or an empty tank. A boost or gas delivery may be all you need. Describe what the vehicle is doing and ask us which one fits.
 
 ## Five questions to ask any tow company
 
@@ -773,7 +1138,7 @@ Before you pay out of pocket, check whether you're already covered. Towing is so
 
 ## After an accident
 
-Only let a tow truck take your vehicle once you know who they are and where it's going. You have the right to choose your tow company and your repair shop. If you're unsure, call the company you trust and wait for them.
+Only let a tow truck take your vehicle once you know who they are and where it's going. Ask which shop or address your car is going to, and name your own if you have one. If police are there, ask them how it works. In Saskatchewan police must be told when a vehicle has to be towed from a collision. If you're unsure, call the company you trust and wait for them.
 
 Want a price right now?, Call Quan's Towing at 306-961-2231. Tell us where the vehicle is, what it is and where it's going.
 
@@ -789,7 +1154,7 @@ Yes. If the only problem is a dead battery or an empty tank, a boost or gas deli
 Sometimes. Check your auto insurance, a roadside membership, your credit card or your vehicle's warranty. After a collision, contact your insurer to start a claim and ask how towing is handled.
 
 ### Get a price
-306-961-2231Quoted on the phone, before we head out.
+306-961-2231Ask for the total before we head out.
 Call now
 
 Won't start in the coldSlid into a ditch?Winter car kitGuide: choosing a tow company
@@ -797,13 +1162,13 @@ Won't start in the coldSlid into a ditch?Winter car kitGuide: choosing a tow com
 ---
 URL: https://vermarahulseo.github.io/quanstowing-preview/guides/winter-car-emergency-kit/
 Title: Winter Car Emergency Kit Checklist (SK) | Quan's Towing
-Summary: A practical winter car emergency kit checklist for Prince Albert and Saskatchewan drivers. What to keep in your vehicle, and why, from a local tow crew.
+Summary: A practical winter car emergency kit checklist for Prince Albert and Saskatchewan drivers. What to keep in your vehicle, and why.
 
 # Winter car emergency kit: a Saskatchewan checklist
 
 What we'd want in the trunk if we were the ones stuck on Highway 2 at minus thirty-five.
 
-Updated December 27, 2026 · 3 min read
+Updated January 1, 2027 · 3 min read
 
 ## Quick answer
 
@@ -821,7 +1186,7 @@ PrintClear
 
 - Hand and foot warmer packs
 
-- Candle in a deep tin can, plus matches or a lighter
+- Candle in a deep tin can, plus matches or a lighter. Open a window a little while it burns
 
 ## Get unstuck
 
@@ -880,11 +1245,11 @@ Slid into a ditch?Won't start in the coldWhat a tow costsGuide: highway breakdow
 ---
 URL: https://vermarahulseo.github.io/quanstowing-preview/services/battery-boost/
 Title: Battery Boost in Prince Albert, SK | Quan's Towing
-Summary: Dead battery in Prince Albert? Quan's Towing comes to your driveway, work or the roadside and boosts your vehicle, even at minus thirty. Call 306-961-2231.
+Summary: Dead battery in Prince Albert? Quan's Towing comes to your driveway, work or the roadside and boosts your vehicle. Call 306-961-2231.
 
 # Battery boosts in Prince Albert
 
-Turn the key and all you get is clicking? It's the call we get most when the temperature drops. We'll come to you and get it started.
+Turn the key and all you get is clicking? Cold is hard on batteries. Tell us where the vehicle is and ask for a boost.
 
 Call 306-961-2231Text your location
 
@@ -904,9 +1269,13 @@ Quan's Towing does mobile battery boosts (jump starts) in Prince Albert, SK. At 
 
 If the engine cranks normally but won't catch, the battery's probably fine. Tell us what you're hearing and we'll help you work out whether you need a boost or a tow.
 
+Never boost a frozen, cracked, swollen or leaking battery. It can explode. A dead battery can freeze in deep cold. If you see ice or a bulging case, leave it alone and tell us when you call.
+
+Have cables and a second car? Read how to boost a battery safely first.
+
 ## After the boost
 
-- Drive for at least 20–30 minutes so it can recharge
+- Drive for 20 to 30 minutes or more. A short drive may not fully charge it
 
 - Don't shut it off at the very next stop
 
@@ -938,15 +1307,15 @@ Not always. If you left the lights on, a boost and a good drive may be enough. I
 ---
 URL: https://vermarahulseo.github.io/quanstowing-preview/services/gas-delivery/
 Title: Gas Delivery in Prince Albert, SK | Quan's Towing
-Summary: Ran out of gas in Prince Albert or on a nearby highway? Quan's Towing brings enough fuel to get you to the next station. Call 306-961-2231.
+Summary: Ran out of gas in Prince Albert or on a nearby highway? Quan's Towing brings fuel to you, so you can drive to a station. Call 306-961-2231.
 
 # Gas delivery in Prince Albert
 
-The gauge said you had a few kilometres left. It lied. Stay with your vehicle and we'll bring the gas to you.
+Out of gas in Prince Albert or nearby? Stay with your vehicle and call. We bring fuel to you, so you can drive to a station.
 
 Call 306-961-2231Text your location
 
-Out of gas near Prince Albert, SK? Call Quan's Towing at 306-961-2231. We'll bring enough fuel to get you to the nearest station, so you don't have to walk a busy road or a cold highway with a jerry can.
+Out of gas near Prince Albert, SK? Call Quan's Towing at 306-961-2231. We bring fuel to you, so you don't have to walk a busy road or a cold highway with a jerry can.
 
 ## Why not just walk to a station?
 
@@ -971,7 +1340,7 @@ Battery boostTowingSend my locationGuide: highway breakdowns
 ## Gas delivery questions
 
 ### How much gas do you bring?
-Enough to get you safely to the nearest gas station so you can fill up.
+The idea is to get you to a station where you can fill up. Tell us where you are and what you drive, and ask how much we can bring.
 
 ### Can you bring diesel?
 Tell us your fuel type when you call. If the wrong fuel has already gone in, don't start the engine; it needs a tow instead.
@@ -981,24 +1350,24 @@ Some vehicles need a few extra cranks after running dry. If it still won't go, i
 
 ---
 URL: https://vermarahulseo.github.io/quanstowing-preview/services/
-Title: Towing and Roadside Services in Prince Albert, SK | Quan's Towing
+Title: Towing & Roadside Services, Prince Albert | Quan's Towing
 Summary: Every Quan's Towing service in Prince Albert, SK: towing, battery boosts, winching and ditch pulls, gas delivery, short moves and vehicle transport.
 
 # Towing and roadside services in Prince Albert
 
 Quan's Towing offers six services in Prince Albert, SK: towing, battery boosts, winching, gas delivery, short moves and vehicle transport. One number for all of them: 306-961-2231.
 
-## Towing
-Breakdowns, accidents and cars that aren't safe to drive, taken to the shop, home or yard you choose.
+## Breakdown towing
+Breakdowns, accidents and cars that aren't safe to drive, taken to a shop, your home or a yard.
 
 ## Battery boost
-At home, at work or in a parking lot. Our most common call in winter.
+At home, at work or in a parking lot.
 
 ## Winching & ditch pulls
 Ditch, snowbank or mud. We pull you out slowly and carefully.
 
 ## Gas delivery
-Ran dry? Stay warm. We'll bring enough to reach a station.
+Ran dry? We bring fuel so you can drive to a station.
 
 ## Short moves
 A non-running car moved out of the garage or to a shop down the road.
@@ -1021,7 +1390,7 @@ URL: https://vermarahulseo.github.io/quanstowing-preview/services/short-distance
 Title: Short-Distance Vehicle Moves in Prince Albert | Quan's Towing
 Summary: Need a non-running car moved across the yard, out of a garage or to a shop in Prince Albert? Quan's Towing does short moves. Call 306-961-2231.
 
-# Short-distance vehicle moves
+# Short vehicle moves in Prince Albert
 
 Not every job is an emergency. Sometimes a car just needs to get from here to there and can't do it on its own.
 
@@ -1072,16 +1441,16 @@ Yes. Non-urgent moves are easy to schedule. Call 306-961-2231 and pick a time.
 
 ---
 URL: https://vermarahulseo.github.io/quanstowing-preview/services/towing/
-Title: Towing in Prince Albert, SK | Quan's Towing | 306-961-2231
-Summary: Need a tow in Prince Albert? Quan's Towing tows broken-down and accident-damaged cars, trucks and SUVs to your mechanic, home or yard. Call 306-961-2231.
+Title: Breakdown & Accident Towing, Prince Albert | Quan's Towing
+Summary: Car won't drive, or not safe to drive after a crash? What to do, where we can tow it, and what to tell us. Quan's Towing, Prince Albert, 306-961-2231.
 
-# Towing in Prince Albert
+# Breakdown and accident towing
 
-Broken down, won't start, or not safe to drive after a fender-bender? We'll hook it up properly and take it where it needs to go.
+Broken down, won't start, or not safe to drive after a fender-bender? Tell us what you drive, where you are and where it should go. Someone hurt, a blocked lane, leaking fuel, smoke or fire? Call 911 first.
 
 Call 306-961-2231Text your location
 
-Quan's Towing tows cars, light trucks, SUVs and vans in Prince Albert, SK and nearby. Tell us where you are and where it's going (your mechanic, a dealer, a body shop, home or a yard) and we'll take it there.
+Quan's Towing tows cars, light trucks, SUVs and vans in Prince Albert, SK and nearby. Tell us where you are and where it's going (your mechanic, a dealer, a body shop, home or a yard).
 
 ## When it's time for a tow
 
@@ -1091,23 +1460,27 @@ Some problems can be fixed on the spot. Others get more expensive every kilometr
 
 - The oil, temperature or brake light is on
 
-- You see smoke, smell burning or something's leaking
+- It is leaking oil or coolant, or something smells burnt
 
 - A wheel, tire or suspension part got damaged
 
 - You've been in a collision and it isn't safe to drive
 
+After a crash, call police before the tow. In Saskatchewan a collision must be reported to police right away if someone is hurt, if it was a hit and run, if a driver seems impaired, if a vehicle from outside the province is involved, or if a vehicle has to be towed from the scene. What to do after a collision
+
 ## Before we get there
+
+For smoke, fire or leaking fuel, get everyone well away from the vehicle and from traffic. Otherwise stay inside with your belt on, if the vehicle is in a safe spot.
 
 - Get as far off the road as you safely can and turn on your hazards
 
-- Take out valuables, paperwork and your garage remote
+- If it is safe to go to the vehicle, take out valuables, paperwork and your garage remote
 
 - Have your shop's address ready
 
 - After an accident, keep your insurance and police report numbers handy
 
-Not sure it needs a tow? If it's just a dead battery or an empty tank, a boost or some gas is quicker and cheaper. Stuck but not broken? You probably need a winch-out.
+Not sure it needs a tow? If it's just a dead battery or an empty tank, a boost or some gas may be all you need. Stuck but not broken? You probably need a winch-out.
 
 ### Need a tow now?
 306-961-2231Tell us your location, vehicle and where it's headed. Ask for a price before we roll.
@@ -1118,20 +1491,20 @@ Battery boostWinching & ditch pullsVehicle transportGuide: choosing a tow compan
 ## Towing questions
 
 ### Where can you tow my vehicle?
-Wherever you choose: your mechanic, a dealership, a body shop, your home or a storage yard.
+Tell us where it should go: your mechanic, a dealership, a body shop, your home or a storage yard.
 
 ### Can I ride along in the tow truck?
 Ask when you call. It depends on the truck and the situation, and we'll tell you up front so you can plan your ride.
 
 ### Do you tow after an accident?
-Yes. Once police and emergency crews are done, we can clear the vehicle and take it to a shop or yard. Have your insurance claim number handy.
+Yes. If a vehicle has to be towed from the scene, Saskatchewan drivers must report the collision to police right away, so call them first. Once police say it can be moved, tell us which shop or yard it should go to.
 
 ---
 URL: https://vermarahulseo.github.io/quanstowing-preview/services/vehicle-transport/
 Title: Vehicle Transport to and from Prince Albert | Quan's Towing
 Summary: Need a car or truck moved between Prince Albert and another town? Quan's Towing transports vehicles for private sales, repairs and storage. Call 306-961-2231.
 
-# Vehicle transport
+# Vehicle transport to and from Prince Albert
 
 Bought a truck two towns over? Sending a car to a body shop or into storage? We'll haul it, so you don't need a second driver.
 
@@ -1157,7 +1530,7 @@ Pickup and drop-off addresses, make and model, whether it runs, and when you nee
 
 - 
 ### Get your price
-We quote it before anything's booked.
+Ask for the total price before you book.
 
 - 
 ### Hand over the keys
@@ -1185,9 +1558,9 @@ URL: https://vermarahulseo.github.io/quanstowing-preview/services/winching/
 Title: Winching and Ditch Pulls in Prince Albert, SK | Quan's Towing
 Summary: In the ditch, a snowbank or mud near Prince Albert? Quan's Towing winches vehicles out carefully and tows them if needed. Call 306-961-2231.
 
-# Winching & ditch pulls
+# Ditch pulls and winching in Prince Albert
 
-Slid off on black ice, buried in a snowbank or sunk in a muddy approach? We'll pull you out slowly and carefully, without adding damage.
+Slid off on black ice, buried in a snowbank or sunk in a muddy approach? We'll pull you out slowly and carefully, and check it over with you afterwards.
 
 Call 306-961-2231Text your location
 
@@ -1197,7 +1570,7 @@ Quan's Towing winches cars, trucks and SUVs out of ditches, snowbanks, mud and s
 
 - 
 ### Check everyone's okay
-If anyone's hurt or you're blocking a lane, call 911 first.
+If anyone's hurt, fuel is leaking or you're blocking a lane, call 911 first.
 
 - 
 ### Stop spinning the tires
@@ -1205,7 +1578,7 @@ It polishes the snow into ice and digs you deeper.
 
 - 
 ### Clear the tailpipe
-Before you idle for heat, make sure the exhaust isn't packed with snow.
+Snow in the exhaust can push carbon monoxide inside. Clear it before you run the engine, if you can reach it away from traffic. If not, leave the engine off.
 
 - 
 ### Call us with a landmark
@@ -1218,7 +1591,7 @@ Friends with a tow rope mean well, but a hard jerk can snap the strap, bend a bu
 We get vehicles out of highway ditches after whiteouts, snowbanks in back lanes and driveways, muddy farm approaches and lake lots in spring, and anywhere you've high-centred on ice.
 
 ### Stuck right now?
-306-961-2231Stay in your vehicle if you're near traffic. Keep your hazards on.
+306-961-2231Hazards on. Stay in and buckled if the vehicle is in a safe spot. If you could be hit, get out on the side away from traffic.
 Call now
 
 TowingBattery boostWhere we goGuide: slid into a ditch
@@ -1226,10 +1599,10 @@ TowingBattery boostWhere we goGuide: slid into a ditch
 ## Winching questions
 
 ### Should I try to rock my car out of the snow?
-A gentle rock is fine. Spinning the tires hard turns snow into ice, digs you in deeper and can hurt the transmission. If it isn't moving after a few tries, call for a winch-out.
+On flat ground, a gentle rock is fine. Not if the vehicle is tilted, on a slope or close to traffic. Spinning the tires hard turns snow into ice, digs you in deeper and can hurt the transmission. If it isn't moving after a few tries, call for a winch-out.
 
 ### Will winching damage my vehicle?
-Done properly, with the right straps and attachment points and a slow, steady pull, winching is the gentlest way to get a stuck vehicle out.
+Done properly, with the right straps and attachment points and a slow, steady pull, a winch is much gentler than a hard jerk from a pickup. Any recovery carries some risk, so we look at the vehicle with you first.
 
 ### What if it can't be driven afterwards?
 We'll look it over with you. If something's damaged, we can tow it straight to your mechanic or home.

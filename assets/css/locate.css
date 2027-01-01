@@ -1,0 +1,51 @@
+/* Location tool: home and contact. --u = map units per screen pixel, set by locate.js */
+.loc{scroll-margin-top:80px}
+.loc-map{margin:0;position:relative}
+.map{--u:2;display:block;width:100%;aspect-ratio:1/1;background:var(--white);border:1px solid var(--line);cursor:crosshair;touch-action:manipulation;overflow:hidden}
+.map path{fill:none;vector-effect:non-scaling-stroke;stroke-linejoin:round;stroke-linecap:round}
+.map .m-tree{fill:#B9CACB;stroke:none}
+.map .m-river{stroke:#C4DBE3;stroke-width:9px}
+.map .m-lake{fill:#C4DBE3;stroke:none}
+.m-minor path{stroke:#AEB9BC;stroke-width:1.6px}
+.m-main path{stroke:#3A4347;stroke-width:4.5px}
+.m-sh g g,.m-town g g,.m-pa g,.m-yard,.m-spot{transform:scale(var(--u))}
+.m-sh rect{fill:#fff;stroke:#3A4347;stroke-width:1.5px}
+.m-sh text{font:700 12.5px Archivo,system-ui,sans-serif;text-anchor:middle;fill:var(--ink)}
+.m-town circle{fill:#fff;stroke:#3A4347;stroke-width:2px}
+.m-town text{font:500 13px Archivo,system-ui,sans-serif;fill:#39444A;paint-order:stroke;stroke:#fff;stroke-width:3.5px;stroke-linejoin:round}
+.m-town [data-p="Prince Albert"] circle{display:none}
+.m-pa text{font:700 17px 'Archivo Wide',Archivo,system-ui,sans-serif;fill:var(--ink);paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+.m-yard circle{fill:var(--red);stroke:#fff;stroke-width:2px}.m-yard circle+circle{fill:#fff;stroke:none}
+.m-yard text{font:600 13px Archivo,system-ui,sans-serif;fill:var(--red);paint-order:stroke;stroke:#fff;stroke-width:4px}
+.map .m-case,.map .m-line{vector-effect:none;stroke:#fff;stroke-width:calc(var(--u)*9px)}.map .m-line{stroke:var(--red);stroke-width:calc(var(--u)*5px)}
+.map .m-acc{fill:rgba(196,22,28,.1);stroke:var(--red);stroke-width:1px;vector-effect:non-scaling-stroke}
+.m-spot circle{fill:#fff;stroke:var(--red);stroke-width:3px}.m-spot path{stroke:var(--ink);stroke-width:2.6px}
+.m-line.run{stroke-dasharray:1;animation:winch .9s cubic-bezier(.2,.7,.2,1)}
+.m-spot.run{animation:hook .28s .8s backwards}
+@keyframes winch{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes hook{from{opacity:0}}
+.loc figcaption{font-size:1rem;line-height:1.45;padding:12px 0 0;min-height:4.6em}
+.loc figcaption [data-loc-hint]{display:block;font-weight:600}
+.map-box{position:relative}.loc-find{display:none;position:absolute;left:10px;bottom:10px}.loc:target:not(.is-open) .loc-find{display:inline-flex}.loc-osm{position:absolute;right:1px;bottom:1px;font-size:.8rem;line-height:24px;padding:0 8px;background:#fff;color:var(--mute);text-decoration:none}.loc-range{font-size:.94rem;color:var(--mute)}.is-open .loc-range{display:none}
+.loc-top{background:var(--white);border-top:4px solid var(--red);padding:16px 18px 14px}.loc-panel{background:var(--white);padding:18px;margin-top:16px}
+.is-open .map{aspect-ratio:3/2;border-top:0}
+.loc-status{margin:0;font-weight:600}
+.loc-place h2{font-size:clamp(1.5rem,1.2rem + 1.4vw,2.1rem);margin:0 0 6px}
+.loc-more{font-size:1.1rem;line-height:1.4;font-weight:600;margin:0 0 4px}
+.loc-fine{font-size:.94rem;line-height:1.4;color:var(--mute);margin:0}
+.loc-drop{min-height:40px;padding:0;border:0;background:none;color:var(--ink);font:600 .94rem Archivo,system-ui,sans-serif;text-decoration:underline;cursor:pointer}
+.loc-need{border:0;padding:0;margin:0 0 16px;display:flex;flex-wrap:wrap;gap:8px}
+.loc-need legend,.loc-note,.loc-msg b{font-weight:700;padding:0;margin:0 0 8px;display:block}
+.loc-note span{font-weight:400;color:var(--mute)}
+.loc-need label{position:relative;display:block}
+.loc-need input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+.loc-need span{display:flex;align-items:center;min-height:48px;padding:0 14px;border:2px solid #8A9599;border-radius:6px;font-weight:600}
+.loc-need input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff}
+.loc-need input:focus-visible+span{outline:3px solid var(--ink);outline-offset:3px}
+.loc-panel>input{width:100%;min-height:52px;padding:0 14px;border:2px solid #8A9599;border-radius:6px;background:#fff;font:inherit;margin:0 0 16px}
+.loc-msg{background:var(--ice);padding:14px 16px;margin:0 0 16px}.loc-msg b{margin:0 0 4px;font-size:.94rem}
+.loc-msg p{white-space:pre-line;overflow-wrap:anywhere;margin:0;line-height:1.45}
+.loc-send{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 14px}.loc-send .btn{flex:1 1 210px}.loc-send .btn-outline{flex:0 1 auto}
+@media (max-width:899px){.is-open figcaption{min-height:0}.loc-panel{margin-top:10px}}
+@media (min-width:900px){.map{aspect-ratio:6/5}}
+@media (prefers-reduced-motion:reduce){.m-line.run,.m-spot.run{animation:none}}

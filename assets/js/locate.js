@@ -49,6 +49,8 @@
   function keep(e, t) { e.textContent = ''; t.split(/(\w+-\w+)/).forEach(function (s, i) { if (i % 2) { var n = document.createElement('span'); n.className = 'nb'; n.textContent = s; e.appendChild(n); } else e.appendChild(document.createTextNode(s)); }); }
 
   // ---- drawing ----
+  // road signs and town names lie on top of the line
+  var sign = map.querySelector('.m-sh'); if (sign) sign.parentNode.insertBefore(live, sign);
   var names = [].filter.call(map.querySelectorAll('.m-town [data-p]'), function (g) { return g.querySelector('text'); }).map(function (g) { var t = g.querySelector('text'), m = g.transform.baseVal[0].matrix, w = t.textContent.length * 7.8, x = +t.getAttribute('x'), k = t.getAttribute('text-anchor'); var a = k === 'end' ? x - w : k === 'middle' ? x - w / 2 : x; return { g: g, x: m.e, y: m.f, a: a, b: a + w }; });
   function frame(x, y, w) { var r = map.getBoundingClientRect(), a = r.width ? r.height / r.width : .8, h = w * a; return [Math.max(-60, Math.min(full[0] + 60 - w, x - w / 2)), Math.max(-60, Math.min(full[1] + 60 - h, y - h / 2)), w, h]; }
   function show(v) { view = v; map.setAttribute('viewBox', v.map(function (n) { return n.toFixed(1); }).join(' ')); var u = v[2] / (map.getBoundingClientRect().width || 600); map.style.setProperty('--u', u);
@@ -121,21 +123,19 @@
   });
   function at(e) { var m = map.getScreenCTM().inverse(), p = new DOMPoint(e.clientX, e.clientY).matrixTransform(m); return [p.x, p.y]; }
   map.addEventListener('click', function (e) { var q = at(e); if (q[0] < 0 || q[1] < 0 || q[0] > full[0] || q[1] > full[1]) return; place(geo[0] - q[1] / geo[2], geo[1] + q[0] / geo[3], 300, false); });
-  // A short example, once, so people see what the map is for. It stops at the first touch.
+  // One example stays on the map, so people see what it is for. It goes at the first touch.
   var demo = null;
-  function stop() { if (demo) { clearTimeout(demo); demo = null; } }
-  function example(i) {
-    var S = [[53.0322, -105.9878], [53.2137, -106.2400], [53.3900, -105.7507]];
-    if (spot || i >= S.length) { demo = null; line(null); $('hint').textContent = HINT; return; }
-    var q = [X(S[i][1]), Y(S[i][0])], w = words(q, 300); line(q, true); $('hint').textContent = 'Example: ' + w.big.charAt(0).toLowerCase() + w.big.slice(1) + '. ' + w.more;
-    demo = setTimeout(function () { example(i + 1); }, 3600);
+  function stop() { clearTimeout(demo); demo = null; }
+  function example() {
+    if (spot || !panel.hidden) return;
+    var q = [X(-105.3935), Y(53.3650)], w = words(q, 300); line(q, !still.matches); $('hint').textContent = 'Example: ' + w.big.charAt(0).toLowerCase() + w.big.slice(1) + '. ' + w.more + ' Your turn: tap the button or the map.';
   }
   // with a mouse the line follows the pointer and names the place
   map.addEventListener('pointermove', function (e) { if (e.pointerType !== 'mouse' || spot) return; stop(); var q = at(e), w = words(q, 300); line(q); $('hint').textContent = w.far ? '' : w.big + '. ' + w.more; });
-  map.addEventListener('pointerleave', function () { if (!spot) { line(null); $('hint').textContent = HINT; } });
+  map.addEventListener('pointerleave', function () { if (!spot) { if (panel.hidden) example(); else { line(null); $('hint').textContent = HINT; } } });
 
   var want = new URLSearchParams(location.search).get('need'), r = want && box.querySelector('[name=need][value="' + want.replace(/[^a-z]/g, '') + '"]'); if (r) r.checked = true;
   show(home()); line(null); if (r) open();
-  if (!still.matches && 'IntersectionObserver' in window) { var io = new IntersectionObserver(function (e) { if (!e[0].isIntersecting) return; io.disconnect(); if (panel.hidden) demo = setTimeout(function () { example(0); }, 900); }, { threshold: .5 }); io.observe(map); }
+  if ('IntersectionObserver' in window) { var io = new IntersectionObserver(function (e) { if (!e[0].isIntersecting) return; io.disconnect(); if (panel.hidden) demo = setTimeout(example, still.matches ? 0 : 500); }, { threshold: .3 }); io.observe(map); }
   if ('ResizeObserver' in window) { var w0 = map.clientWidth; new ResizeObserver(function () { var w = map.getBoundingClientRect().width; if (Math.abs(w - w0) < 2) return; w0 = w; show(spot && !spot.w.far ? zoomTo([X(+spot.ll.split(',')[1]), Y(+spot.ll.split(',')[0])]) : home()); }).observe(map); }
 })();
